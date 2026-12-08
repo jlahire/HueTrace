@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.png" alt="HueTrace logo" width="200">
+</p>
+
 # HueTrace
 
 Turns a folder of photos into printable coloring pages: black line art on a
