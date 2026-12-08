@@ -1,0 +1,6 @@
+numpy
+opencv-python-headless>=4.5
+pillow>=9
+pillow-heif
+onnxruntime>=1.17
+rembg>=2.0.50

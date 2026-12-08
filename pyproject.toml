@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "huetrace"
+version = "0.1.0"
+description = "Turn photos into printable coloring pages."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+dependencies = [
+    "numpy",
+    "opencv-python-headless>=4.5",
+    "pillow>=9",
+]
+
+[project.optional-dependencies]
+enhanced = ["onnxruntime>=1.17", "rembg>=2.0.50"]
+nvidia = ["onnxruntime-gpu>=1.19", "rembg>=2.0.50"]
+directml = ["onnxruntime-directml>=1.17", "rembg>=2.0.50"]
+openvino = ["onnxruntime-openvino>=1.17", "rembg>=2.0.50"]
+qnn = ["onnxruntime-qnn>=1.17", "rembg>=2.0.50"]
+heic = ["pillow-heif"]
+
+[project.scripts]
+huetrace = "huetrace.cli:main"
+
+[tool.setuptools]
+packages = ["huetrace"]
